@@ -72,3 +72,35 @@ li {
   border: 1px solid #e2e8f0;
   border-radius: 8px;
 }
+
+.resumen-foco {
+  margin: 0.75rem 0;
+  font-size: 0.9rem;
+  color: #475569;
+}
+.contadores-foco {
+  padding: 0.75rem 1rem;
+  margin: 0.75rem 0;
+  border-radius: 8px;
+}
+
+.contadores-foco p {
+  margin: 0.2rem 0;
+}
+
+.contadores-foco {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+li {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0.9rem;
+  background-color: #f8fafc;
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+}

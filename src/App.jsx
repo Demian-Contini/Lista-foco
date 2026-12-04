@@ -18,12 +18,28 @@ function App() {
     setAcciones((prev) => [...prev, nueva]);
   }
 
+  function alternarCompletada(id) {
+    setAcciones((prev) =>
+      prev.map((accion) =>
+        accion.id === id
+          ? { ...accion, completada: !accion.completada }
+          : accion
+      )
+    );
+  }
+  const totalAcciones = acciones.length;
+  const completadasCount = acciones.filter((accion) => accion.completada).length;
   return (
     <main>
+      <div className="contadores-foco">
       <h1>Mis acciones de Foco (Hoy)</h1>
       <FormularioFoco onAgregar={agregarAccion} />
-      <ListaFoco acciones={acciones} />
+      <p className="contador-foco">Total de acciones: {totalAcciones}</p>
+      <p className="contador-foco">Acciones completadas: {completadasCount}</p>
+      <ListaFoco acciones={acciones} onAlternar={alternarCompletada} />
+      </div>
     </main>
+    
   );
 }
 
